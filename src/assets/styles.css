@@ -1,0 +1,46 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: 'Inter', system-ui, -apple-system, sans-serif;
+  background-color: #f8fafc;
+  color: #1e293b;
+}
+
+.dark body {
+  background-color: #0f172a;
+  color: #f1f5f9;
+}
+
+.editor-container {
+  min-height: calc(100vh - 64px);
+  overflow-y: auto;
+}
+
+.code-editor {
+  font-family: 'Fira Code', 'Consolas', monospace;
+  font-size: 14px;
+  line-height: 1.6;
+}
+
+/* Tab Styles */
+.tab-content {
+  transition: opacity 0.3s ease-in-out, transform 0.3s ease-in-out;
+}
+
+.tab-content.hidden-tab {
+  opacity: 0;
+  transform: translateX(20px);
+}
+
+.tab-content.active-tab {
+  opacity: 1;
+  transform: translateX(0);
+}
